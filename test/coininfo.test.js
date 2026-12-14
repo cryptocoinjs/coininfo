@@ -19,7 +19,8 @@ test('+ coininfo()', function (t) {
       'rdd', 'rdd-test',
       'mona', 'mona-test',
       'rvn', 'rvn-test',
-      'x42', 'x42-test'
+      'x42', 'x42-test',
+      'tri'
     ]
 
     coins.forEach(function (c) {

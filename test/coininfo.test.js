@@ -10,6 +10,7 @@ test('+ coininfo()', function (t) {
       'city', 'city-test',
       'doge', 'doge-test',
       'ltc', 'ltc-test',
+      'maza', 'maza-test',
       'via', 'via-test',
       'grs', 'grs-test',
       'nbt',

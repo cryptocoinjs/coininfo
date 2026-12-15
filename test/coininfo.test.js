@@ -19,13 +19,21 @@ test('+ coininfo()', function (t) {
       'rdd', 'rdd-test',
       'mona', 'mona-test',
       'rvn', 'rvn-test',
-      'x42', 'x42-test'
+      'x42', 'x42-test',
+      'tri'
     ]
 
     coins.forEach(function (c) {
       t.ok(ci(c).versions.scripthash, 'should return valid data for ' + c)
     })
 
+    t.end()
+  })
+
+  t.test('Triangles signed message prefix', function (t) {
+    var prefix = ci('TRI').toBitcoinJS().messagePrefix
+    t.equal(prefix.slice(1), 'Triangles Signed Message:\n')
+    t.equal(prefix.charCodeAt(0), Buffer.byteLength(prefix.slice(1)))
     t.end()
   })
 

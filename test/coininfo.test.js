@@ -30,6 +30,13 @@ test('+ coininfo()', function (t) {
     t.end()
   })
 
+  t.test('Triangles signed message prefix', function (t) {
+    var prefix = ci('TRI').toBitcoinJS().messagePrefix
+    t.equal(prefix.slice(1), 'Triangles Signed Message:\n')
+    t.equal(prefix.charCodeAt(0), Buffer.byteLength(prefix.slice(1)))
+    t.end()
+  })
+
   t.test('versions', function (t) {
     t.test('should return the version', function (t) {
       var v = ci('LTC').versions
